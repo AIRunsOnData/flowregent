@@ -27,7 +27,7 @@ dev = ["pytest>=8", "ruff>=0.8"]
 flowregent = "flowregent.cli:main"
 
 [project.urls]
-Homepage = "https://airunsondata.com/products/flowregent/"
+Homepage = "https://airunsondata.com/projects/flowregent/"
 Source = "https://github.com/AIRunsOnData/flowregent"
 
 [tool.hatch.build.targets.wheel]
