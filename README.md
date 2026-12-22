@@ -6,7 +6,7 @@ FlowRegent runs workflows in which each step can be an AI agent. It survives wor
 without paying for finished steps twice, and it learns from its own run data which model is good
 enough for each kind of step.
 
-> **Status: planning (v0.0.1).** The repository structure is in place; the engine is being built.
+> **Status: planning (v0.0.2).** The repository structure is in place; the engine is being built.
 > Nothing below is released yet.
 
 ## Planned
